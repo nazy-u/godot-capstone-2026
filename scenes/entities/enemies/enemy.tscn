@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://8qcqx6ujpcqo"]
 
-[ext_resource type="Texture2D" uid="uid://dd14yvscw8gcd" path="res://assets/sprites/player/Warrior_Blue.png" id="1_1hmtu"]
-[ext_resource type="Script" uid="uid://03p7yosw83m7" path="res://scenes/entities/player/player.gd" id="1_635qg"]
+[ext_resource type="Script" uid="uid://cg5nvio2eojui" path="res://scenes/entities/enemies/enemy.gd" id="1_essrt"]
+[ext_resource type="Texture2D" uid="uid://ylse6gpvtwpm" path="res://assets/sprites/enemies/Warrior_Red.png" id="2_c8ylr"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_635qg"]
 radius = 23.021729
@@ -196,16 +196,17 @@ states/run/position = Vector2(616.30994, 57.26999)
 transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_1murt"), "idle", "run", SubResource("AnimationNodeStateMachineTransition_5sj0x"), "run", "idle", SubResource("AnimationNodeStateMachineTransition_ovg4i"), "idle", "attack", SubResource("AnimationNodeStateMachineTransition_bj7e2"), "run", "attack", SubResource("AnimationNodeStateMachineTransition_7wli1"), "attack", "idle", SubResource("AnimationNodeStateMachineTransition_j0oqr")]
 graph_offset = Vector2(104.91288, 59.437485)
 
-[node name="Player" type="CharacterBody2D" unique_id=983239]
-script = ExtResource("1_635qg")
+[node name="Enemy" type="CharacterBody2D" unique_id=983239]
+script = ExtResource("1_essrt")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=976973535]
 position = Vector2(0, -32)
-texture = ExtResource("1_1hmtu")
+texture = ExtResource("2_c8ylr")
 hframes = 6
 vframes = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1546827415]
+position = Vector2(2, -51)
 shape = SubResource("CircleShape2D_635qg")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1978086976]
@@ -219,3 +220,5 @@ tree_root = SubResource("AnimationNodeStateMachine_7wli1")
 anim_player = NodePath("../AnimationPlayer")
 parameters/attack/BlendSpace2D/blend_position = Vector2(0, 0)
 parameters/attack/TimeScale/scale = 1.0
+
+[node name="Area2D" type="Area2D" parent="." unique_id=972387044]
