@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ccfyuirunlq5u"]
+
+[ext_resource type="Script" uid="uid://ck7jo7ynqfmp3" path="res://Castle.gd" id="1_igsh0"]
+[ext_resource type="Texture2D" uid="uid://cbw5j4ln1e652" path="res://resources/Tiny Swords (Free Pack)/Buildings/Black Buildings/Castle.png" id="2_ucxtu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nsbks"]
+size = Vector2(311, 208)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bc1fh"]
+size = Vector2(61, 75)
+
+[node name="Castle" type="Area2D" unique_id=1383472880]
+collision_layer = 2
+script = ExtResource("1_igsh0")
+team = null
+max_hp = null
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=897586721]
+texture = ExtResource("2_ucxtu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=174335605]
+position = Vector2(-0.5, 17)
+shape = SubResource("RectangleShape2D_nsbks")
+
+[node name="EntryZone" type="Area2D" parent="." unique_id=1253792531]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EntryZone" unique_id=1712205917]
+position = Vector2(0.5, 84.5)
+shape = SubResource("RectangleShape2D_bc1fh")

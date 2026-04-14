@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dbnfj563yqgon"]
+
+[ext_resource type="PackedScene" uid="uid://8qcqx6ujpcqo" path="res://scenes/player.tscn" id="1_2dftf"]
+[ext_resource type="PackedScene" uid="uid://d7hope02mwyy" path="res://scenes/World.tscn" id="2_rvslj"]
+
+[node name="World" type="Node2D" unique_id=1789255300]
+
+[node name="Player" parent="." unique_id=983239 instance=ExtResource("1_2dftf")]
+
+[node name="LevelContainer" parent="." unique_id=1048584171 instance=ExtResource("2_rvslj")]
