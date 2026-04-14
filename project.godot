@@ -19,6 +19,10 @@ run/main_scene="uid://8qcqx6ujpcqo"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GameState="*uid://cwbygsaq1rcja"
+
 [input]
 
 left={
