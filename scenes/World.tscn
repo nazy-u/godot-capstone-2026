@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d7hope02mwyy"]
+
+[ext_resource type="PackedScene" uid="uid://ccfyuirunlq5u" path="res://scenes/Castle.tscn" id="1_kqs1s"]
+
+[node name="LevelContainer" type="Node2D" unique_id=1048584171]
+
+[node name="Castle2" parent="." unique_id=1383472880 instance=ExtResource("1_kqs1s")]
+z_index = -1
+position = Vector2(0, -2)
+team = 1
+max_hp = 500
