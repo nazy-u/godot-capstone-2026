@@ -1,0 +1,12 @@
+[gd_resource type="TileSet" format=3 uid="uid://btlapraul7grf"]
+
+[ext_resource type="Texture2D" uid="uid://cxfsljlcyqmwt" path="res://Tiny Swords (Free Pack)/Terrain/Tileset/Shadow.png" id="1_3p04m"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y0tqy"]
+texture = ExtResource("1_3p04m")
+texture_region_size = Vector2i(192, 192)
+0:0/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_y0tqy")

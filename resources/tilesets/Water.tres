@@ -1,0 +1,13 @@
+[gd_resource type="TileSet" format=3 uid="uid://cgielgdegjaxk"]
+
+[ext_resource type="Texture2D" uid="uid://by06u8uhe2j4t" path="res://Tiny Swords (Free Pack)/Terrain/Tileset/Water Background color.png" id="1_3kekh"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t8dge"]
+texture = ExtResource("1_3kekh")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+terrain_set_0/mode = 0
+sources/0 = SubResource("TileSetAtlasSource_t8dge")
