@@ -1,7 +1,8 @@
-[gd_scene format=3 uid="uid://8qcqx6ujpcqo"]
+[gd_scene format=3]
 
 [ext_resource type="Script" uid="uid://cg5nvio2eojui" path="res://scenes/entities/enemies/enemy.gd" id="1_essrt"]
 [ext_resource type="Texture2D" uid="uid://ylse6gpvtwpm" path="res://assets/sprites/enemies/Warrior_Red.png" id="2_c8ylr"]
+[ext_resource type="PackedScene" uid="uid://c5pj4ng36wppk" path="res://scenes/effects/death.tscn" id="2_pm80n"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_635qg"]
 radius = 23.021729
@@ -202,6 +203,7 @@ height = 68.0
 
 [node name="Enemy" type="CharacterBody2D" unique_id=983239]
 script = ExtResource("1_essrt")
+death_packed = ExtResource("2_pm80n")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=976973535]
 position = Vector2(0, -32)
@@ -232,5 +234,5 @@ input_pickable = false
 monitoring = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=785277196]
-position = Vector2(0, -27)
+position = Vector2(0, -30)
 shape = SubResource("CapsuleShape2D_essrt")
