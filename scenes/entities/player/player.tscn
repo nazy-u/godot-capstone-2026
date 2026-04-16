@@ -428,7 +428,7 @@ parameters/attack/BlendSpace2D/blend_position = Vector2(0, 0)
 parameters/attack/TimeScale/scale = 1.0
 
 [node name="HurtBox" type="Area2D" parent="." unique_id=310594635]
-collision_layer = 16
+collision_layer = 32
 collision_mask = 0
 input_pickable = false
 monitoring = false
@@ -440,7 +440,7 @@ shape = SubResource("CapsuleShape2D_5sj0x")
 [node name="HitBox" type="Area2D" parent="." unique_id=1843144006]
 position = Vector2(22, -60)
 collision_layer = 0
-collision_mask = 32
+collision_mask = 16
 input_pickable = false
 monitoring = false
 monitorable = false
