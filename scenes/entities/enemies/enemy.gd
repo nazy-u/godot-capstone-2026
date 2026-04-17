@@ -115,5 +115,4 @@ func death() -> void:
 
 
 func _on_hit_box_area_entered(area: Area2D) -> void:
-	print("Enemy Hit")
 	area.owner.take_damage(attack_damage)
