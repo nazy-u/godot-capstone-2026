@@ -355,7 +355,7 @@ blend_mode = 1
 [sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_8akj5"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_5sj0x"]
-graph_offset = Vector2(23.157427, 204.0366)
+graph_offset = Vector2(-136.81693, 89.065186)
 nodes/output/position = Vector2(500, 290)
 nodes/BlendSpace2D/node = SubResource("AnimationNodeBlendSpace2D_1murt")
 nodes/BlendSpace2D/position = Vector2(70, 200)
@@ -392,7 +392,7 @@ states/idle/position = Vector2(438.1775, 99.0675)
 states/run/node = SubResource("AnimationNodeAnimation_bj7e2")
 states/run/position = Vector2(616.30994, 57.26999)
 transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_1murt"), "idle", "run", SubResource("AnimationNodeStateMachineTransition_5sj0x"), "run", "idle", SubResource("AnimationNodeStateMachineTransition_ovg4i"), "idle", "attack", SubResource("AnimationNodeStateMachineTransition_bj7e2"), "run", "attack", SubResource("AnimationNodeStateMachineTransition_7wli1"), "attack", "idle", SubResource("AnimationNodeStateMachineTransition_j0oqr")]
-graph_offset = Vector2(104.91288, 59.437485)
+graph_offset = Vector2(114.47948, -16.71168)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5sj0x"]
 radius = 23.0
