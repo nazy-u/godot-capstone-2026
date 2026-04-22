@@ -1,0 +1,21 @@
+[gd_resource type="TileSet" format=3 uid="uid://b2qe88jurd1vl"]
+
+[ext_resource type="Texture2D" uid="uid://rjhkp7pgyghr" path="res://assets/environment/tilesheets/NavMeshPainter.png" id="1_g8txp"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_e7grg"]
+vertices = PackedVector2Array(16, 16, -16, 16, -16, -16, 16, -16)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)])
+agent_radius = 0.0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4bs2e"]
+texture = ExtResource("1_g8txp")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_e7grg")
+2:0/0 = 0
+
+[resource]
+tile_size = Vector2i(32, 32)
+navigation_layer_0/layers = 1
+sources/0 = SubResource("TileSetAtlasSource_4bs2e")

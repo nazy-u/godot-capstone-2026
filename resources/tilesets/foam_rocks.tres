@@ -1,0 +1,39 @@
+[gd_resource type="TileSet" format=3 uid="uid://y0kxopkr3atq"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ihcqn"]
+load_path = "res://.godot/imported/Water Foam.png-23c75d21b84b025fcbb279fc001e3189.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e7grg"]
+texture = SubResource("CompressedTexture2D_ihcqn")
+texture_region_size = Vector2i(192, 192)
+0:0/animation_speed = 8.0
+0:0/animation_mode = 1
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/animation_frame_8/duration = 1.0
+0:0/animation_frame_9/duration = 1.0
+0:0/animation_frame_10/duration = 1.0
+0:0/animation_frame_11/duration = 1.0
+0:0/animation_frame_12/duration = 1.0
+0:0/animation_frame_13/duration = 1.0
+0:0/animation_frame_14/duration = 1.0
+0:0/animation_frame_15/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7l7f8"]
+load_path = "res://.godot/imported/Water Rocks_02.png-ebe1ace454b1673bde57bd562302e642.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f6xqv"]
+texture = SubResource("CompressedTexture2D_7l7f8")
+texture_region_size = Vector2i(64, 64)
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_e7grg")
+sources/1 = SubResource("TileSetAtlasSource_f6xqv")

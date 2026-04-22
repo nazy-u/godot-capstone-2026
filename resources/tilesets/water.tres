@@ -1,0 +1,14 @@
+[gd_resource type="TileSet" format=3 uid="uid://cgielgdegjaxk"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dj26u"]
+load_path = "res://.godot/imported/Water Background color.png-71f6ae769499a7aee43d2ac7208839ea.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t8dge"]
+texture = SubResource("CompressedTexture2D_dj26u")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+terrain_set_0/mode = 0
+sources/0 = SubResource("TileSetAtlasSource_t8dge")

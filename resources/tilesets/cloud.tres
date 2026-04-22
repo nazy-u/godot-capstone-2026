@@ -1,0 +1,61 @@
+[gd_resource type="TileSet" format=3 uid="uid://faobghvo74qh"]
+
+[ext_resource type="Texture2D" uid="uid://fu80bjd4b86u" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_01.png" id="1_6basj"]
+[ext_resource type="Texture2D" uid="uid://clxjymeovktia" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_02.png" id="2_jxf8i"]
+[ext_resource type="Texture2D" uid="uid://bw6q408u1uoe5" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_03.png" id="3_4m3bb"]
+[ext_resource type="Texture2D" uid="uid://cenoyeklyqt73" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_04.png" id="4_g66r6"]
+[ext_resource type="Texture2D" uid="uid://cvutw7mpbgr72" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_05.png" id="5_6bpyh"]
+[ext_resource type="Texture2D" uid="uid://c6613cvjmxiv" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_06.png" id="6_o3r3q"]
+[ext_resource type="Texture2D" uid="uid://c1fv0ryqrugsq" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_07.png" id="7_j2t1c"]
+[ext_resource type="Texture2D" uid="uid://by2fqp8ki1v1b" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_08.png" id="8_e215t"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5vjfb"]
+texture = ExtResource("1_6basj")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a4p32"]
+texture = ExtResource("2_jxf8i")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_58xop"]
+texture = ExtResource("3_4m3bb")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7dsyr"]
+texture = ExtResource("4_g66r6")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_exi77"]
+texture = ExtResource("5_6bpyh")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c4mcf"]
+texture = ExtResource("6_o3r3q")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ravek"]
+texture = ExtResource("7_j2t1c")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ihojj"]
+texture = ExtResource("8_e215t")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_5vjfb")
+sources/1 = SubResource("TileSetAtlasSource_a4p32")
+sources/2 = SubResource("TileSetAtlasSource_58xop")
+sources/3 = SubResource("TileSetAtlasSource_7dsyr")
+sources/4 = SubResource("TileSetAtlasSource_exi77")
+sources/5 = SubResource("TileSetAtlasSource_c4mcf")
+sources/6 = SubResource("TileSetAtlasSource_ravek")
+sources/7 = SubResource("TileSetAtlasSource_ihojj")

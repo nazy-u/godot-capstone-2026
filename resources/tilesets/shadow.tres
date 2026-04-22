@@ -1,0 +1,13 @@
+[gd_resource type="TileSet" format=3 uid="uid://btlapraul7grf"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pphbs"]
+load_path = "res://.godot/imported/Shadow.png-799847d1415775b41647d8d62019e4f5.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y0tqy"]
+texture = SubResource("CompressedTexture2D_pphbs")
+texture_region_size = Vector2i(192, 192)
+0:0/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_y0tqy")
