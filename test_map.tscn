@@ -1,17 +1,6 @@
 [gd_scene format=4 uid="uid://cxjut138tn4ko"]
 
-[ext_resource type="Texture2D" uid="uid://by06u8uhe2j4t" path="res://Tiny Swords (Free Pack)/Terrain/Tileset/Water Background color.png" id="1_r7dft"]
-[ext_resource type="Texture2D" uid="uid://cr8akm2ecna0r" path="res://Tiny Swords (Free Pack)/Terrain/Tileset/Water Foam.png" id="2_icpcy"]
-[ext_resource type="Texture2D" uid="uid://cwnxs70gh1qq7" path="res://Tiny Swords (Free Pack)/Terrain/Decorations/Rocks in the Water/Water Rocks_02.png" id="3_e7grg"]
-[ext_resource type="Texture2D" uid="uid://busegnvmcnp1p" path="res://Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color3.png" id="4_f6xqv"]
-[ext_resource type="Texture2D" uid="uid://cxfsljlcyqmwt" path="res://Tiny Swords (Free Pack)/Terrain/Tileset/Shadow.png" id="5_4bs2e"]
-[ext_resource type="Texture2D" uid="uid://b7oisvfi5hado" path="res://Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe1.png" id="6_y0tqy"]
-[ext_resource type="Texture2D" uid="uid://6fb2jusq7hd2" path="res://Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe2.png" id="7_5vjfb"]
-[ext_resource type="Texture2D" uid="uid://ch4ltgn28olku" path="res://Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe3.png" id="8_dmidp"]
-[ext_resource type="Texture2D" uid="uid://dfcls6713dqff" path="res://Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree3.png" id="9_a4p32"]
-[ext_resource type="Texture2D" uid="uid://bvgqfb8h0nd5c" path="res://Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree4.png" id="10_vssm6"]
 [ext_resource type="Texture2D" uid="uid://b3j5apy3hehe2" path="res://assets/environment/tilesheets/Props.png" id="11_gh71b"]
-[ext_resource type="Texture2D" uid="uid://bce0ojxc6p5no" path="res://Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color1.png" id="12_i1fao"]
 [ext_resource type="Texture2D" uid="uid://fu80bjd4b86u" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_01.png" id="13_gq61q"]
 [ext_resource type="PackedScene" uid="uid://8qcqx6ujpcqo" path="res://scenes/entities/player/player.tscn" id="13_icpcy"]
 [ext_resource type="Texture2D" uid="uid://clxjymeovktia" path="res://scenes/maps/Tiny Swords (Free Pack)/Terrain/Decorations/Clouds/Clouds_02.png" id="14_u36aa"]
@@ -24,8 +13,11 @@
 [ext_resource type="Texture2D" uid="uid://rjhkp7pgyghr" path="res://assets/environment/tilesheets/NavMeshPainter.png" id="22_icpcy"]
 [ext_resource type="PackedScene" uid="uid://blexf22sr7lyd" path="res://scenes/entities/enemies/enemy.tscn" id="22_r7dft"]
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dj26u"]
+load_path = "res://.godot/imported/Water Background color.png-71f6ae769499a7aee43d2ac7208839ea.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t8dge"]
-texture = ExtResource("1_r7dft")
+texture = SubResource("CompressedTexture2D_dj26u")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 
@@ -34,8 +26,11 @@ tile_size = Vector2i(64, 64)
 terrain_set_0/mode = 0
 sources/0 = SubResource("TileSetAtlasSource_t8dge")
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ihcqn"]
+load_path = "res://.godot/imported/Water Foam.png-23c75d21b84b025fcbb279fc001e3189.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e7grg"]
-texture = ExtResource("2_icpcy")
+texture = SubResource("CompressedTexture2D_ihcqn")
 texture_region_size = Vector2i(192, 192)
 0:0/animation_speed = 8.0
 0:0/animation_mode = 1
@@ -57,8 +52,11 @@ texture_region_size = Vector2i(192, 192)
 0:0/animation_frame_15/duration = 1.0
 0:0/0 = 0
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7l7f8"]
+load_path = "res://.godot/imported/Water Rocks_02.png-ebe1ace454b1673bde57bd562302e642.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f6xqv"]
-texture = ExtResource("3_e7grg")
+texture = SubResource("CompressedTexture2D_7l7f8")
 texture_region_size = Vector2i(64, 64)
 
 [sub_resource type="TileSet" id="TileSet_jdmmv"]
@@ -66,8 +64,11 @@ tile_size = Vector2i(64, 64)
 sources/0 = SubResource("TileSetAtlasSource_e7grg")
 sources/1 = SubResource("TileSetAtlasSource_f6xqv")
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3qa0k"]
+load_path = "res://.godot/imported/Tilemap_color3.png-0d40b08eec63d8294dc0d9677295a655.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r0pc2"]
-texture = ExtResource("4_f6xqv")
+texture = SubResource("CompressedTexture2D_3qa0k")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 0:0/0/terrain_set = 0
@@ -192,8 +193,11 @@ terrain_set_0/terrain_0/name = "Ground 0"
 terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
 sources/3 = SubResource("TileSetAtlasSource_r0pc2")
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pphbs"]
+load_path = "res://.godot/imported/Shadow.png-799847d1415775b41647d8d62019e4f5.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y0tqy"]
-texture = ExtResource("5_4bs2e")
+texture = SubResource("CompressedTexture2D_pphbs")
 texture_region_size = Vector2i(192, 192)
 0:0/0 = 0
 
@@ -201,8 +205,11 @@ texture_region_size = Vector2i(192, 192)
 tile_size = Vector2i(64, 64)
 sources/0 = SubResource("TileSetAtlasSource_y0tqy")
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1ygvo"]
+load_path = "res://.godot/imported/Bushe1.png-82dbb20b4f32f8118be24626a7108e1f.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vssm6"]
-texture = ExtResource("6_y0tqy")
+texture = SubResource("CompressedTexture2D_1ygvo")
 texture_region_size = Vector2i(128, 128)
 0:0/animation_speed = 8.0
 0:0/animation_mode = 1
@@ -216,9 +223,12 @@ texture_region_size = Vector2i(128, 128)
 0:0/animation_frame_7/duration = 1.0
 0:0/0 = 0
 0:0/0/texture_origin = Vector2i(0, 8)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_khah1"]
+load_path = "res://.godot/imported/Bushe2.png-f62f99646ba629d96072f8ba16199475.ctex"
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gh71b"]
-texture = ExtResource("7_5vjfb")
+texture = SubResource("CompressedTexture2D_khah1")
 texture_region_size = Vector2i(128, 128)
 0:0/animation_speed = 8.0
 0:0/animation_mode = 1
@@ -233,8 +243,11 @@ texture_region_size = Vector2i(128, 128)
 0:0/0 = 0
 0:0/0/texture_origin = Vector2i(0, 8)
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7ckqa"]
+load_path = "res://.godot/imported/Bushe3.png-10779ed871f69366ebb1230f5ab6c077.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i1fao"]
-texture = ExtResource("8_dmidp")
+texture = SubResource("CompressedTexture2D_7ckqa")
 texture_region_size = Vector2i(128, 128)
 0:0/animation_speed = 8.0
 0:0/animation_mode = 1
@@ -249,8 +262,11 @@ texture_region_size = Vector2i(128, 128)
 0:0/0 = 0
 0:0/0/texture_origin = Vector2i(0, 12)
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_olj81"]
+load_path = "res://.godot/imported/Tree3.png-ec7b4a2f55ffe04f06e190ad3e3db2e5.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gq61q"]
-texture = ExtResource("9_a4p32")
+texture = SubResource("CompressedTexture2D_olj81")
 texture_region_size = Vector2i(192, 192)
 0:0/animation_speed = 8.0
 0:0/animation_mode = 1
@@ -266,8 +282,11 @@ texture_region_size = Vector2i(192, 192)
 0:0/0/texture_origin = Vector2i(0, 64)
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_r7dft"]
+load_path = "res://.godot/imported/Tree4.png-3745b1fb55f40d0dcdd446305109acb3.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u36aa"]
-texture = ExtResource("10_vssm6")
+texture = SubResource("CompressedTexture2D_r7dft")
 texture_region_size = Vector2i(192, 192)
 0:0/animation_speed = 8.0
 0:0/animation_mode = 1
@@ -307,8 +326,11 @@ sources/3 = SubResource("TileSetAtlasSource_gq61q")
 sources/4 = SubResource("TileSetAtlasSource_u36aa")
 sources/5 = SubResource("TileSetAtlasSource_dx6cf")
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_icpcy"]
+load_path = "res://.godot/imported/Tilemap_color1.png-13292a6c7e90b1aa4fc7957266a9d2f6.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dmidp"]
-texture = ExtResource("12_i1fao")
+texture = SubResource("CompressedTexture2D_icpcy")
 texture_region_size = Vector2i(64, 64)
 5:0/0 = 0
 5:0/0/terrain_set = 0
