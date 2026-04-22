@@ -1,9 +1,0 @@
-[gd_scene format=3 uid="uid://bke56qyps23bv"]
-
-[ext_resource type="Script" uid="uid://hkn2g2uubsd1" path="res://scenes/main/game_scence.gd" id="1_uvsrv"]
-[ext_resource type="PackedScene" uid="uid://cxjut138tn4ko" path="res://test_map.tscn" id="2_ve0a2"]
-
-[node name="GameScence" type="Node2D" unique_id=1436920092]
-script = ExtResource("1_uvsrv")
-
-[node name="TestMap" parent="." unique_id=1066700616 instance=ExtResource("2_ve0a2")]
