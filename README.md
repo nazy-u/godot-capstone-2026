@@ -2,7 +2,9 @@ This project was created for the Olentangy Academy STEM-Fest Senior Capstone 202
 Collaborators: Naz, Dat
 
 Ran in Godot Engine V4.6.1
+-
 Credits to: 
+-
 Pixel Frog for Tiny Swords Resource Pack
 Game Development Center for Tutorial
 
