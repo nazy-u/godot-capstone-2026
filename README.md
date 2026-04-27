@@ -1,21 +1,31 @@
-Please note that due to asset pack licence and resulting limitations to redistribute assets. This project only contains the assets that are distrubited in the CC0 flagged folder. Other assets will have to be downloaded and added manually from https://pixelfrog-assets.itch.io/tiny-swords
+This project was created for the Olentangy Academy STEM-Fest Senior Capstone 2026.
+-
+Collaborators: Naz, Dat
+-
+Ran in Godot Engine V4.6.1
 
-That includes: 
-Bushe1
-Bushe2
-Bushe3
-Tree3
-Tree4
-Water Foam
-Clouds_01
-Clouds_02
-Clouds_03
-Clouds_04
-Clouds_05
-Clouds_06
-Clouds_07
-Clouds_08
-Shadow
-Tilemap_color1
-Tilemap_color3
-Water Background color
+Credits to: 
+-
+Pixel Frog for Tiny Swords Resource Pack
+
+Game Development Center for Tutorial
+
+To run the project
+-
+1. Download Godot from godotengine.org
+   
+Windows: 
+https://godotengine.org/download/windows/
+
+Mac
+https://godotengine.org/download/macos/
+
+2. Download all files from this project and unzip 
+3. Open Godot Application
+4. Press Import at the top of the project menu, navigate to the location of your files.
+   
+   (IMPORTANT): Make sure to import the whole folder of files, not just the project.godot.
+
+   If your having trouble finding your folder from /Users/name, try moving your folder to the desktop and navigating to Users/name/Desktop
+
+6. Open the project and press Run Project (Alternatively, Windows: F5, Mac: Command + B)
