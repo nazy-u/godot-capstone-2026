@@ -1,7 +1,5 @@
 extends CharacterBody2D
-
 signal died(exp: int) 
-
 enum State {
 	IDLE,
 	CHASE,
@@ -9,7 +7,6 @@ enum State {
 	ATTACK,
 	DEAD
 }
-
 @export_category("Stats")
 @export var speed: int = 128
 @export var attack_damage: int = 10
@@ -20,21 +17,20 @@ enum State {
 @export var exp_reward: int = 600
 @export_category("Related Scenes")
 @export var death_packed: PackedScene
-
 var state: State = State.IDLE
-
 @onready var spawn_point: Vector2 = global_position
 @onready var animation_tree: AnimationTree = $AnimationTree
 @onready var animation_playback: AnimationNodeStateMachinePlayback = $AnimationTree["parameters/playback"]
 @onready var player: CharacterBody2D = get_tree().get_first_node_in_group("player")
 @onready var nav_agent: NavigationAgent2D = $NavigationAgent2D
 
-
 func _ready() -> void:
 	animation_tree.set_active(true)
-	
-	
-func _physics_process(_delta: float) ->void:
+	player = get_tree().get_first_node_in_group("player")
+
+func _physics_process(_delta: float) -> void:
+	if not is_instance_valid(player):
+		return
 	if state == State.DEAD:
 		return
 	if state == State.ATTACK:
@@ -51,7 +47,6 @@ func _physics_process(_delta: float) ->void:
 	elif state != State.IDLE:
 		state = State.IDLE
 		update_animation()
-
 
 func distance_to_player() -> float:
 	return global_position.distance_to(player.global_position)
@@ -70,15 +65,13 @@ func move() -> void:
 		_on_navigation_agent_2d_velocity_computed(velocity)
 	move_and_slide()
 	
-	if state == State.IDLE or State.CHASE:
-		if velocity.x < -0.01:
-			$Sprite2D.flip_h = true
-		elif velocity.x > 0.01: 
-			$Sprite2D.flip_h = false
-			
+	if velocity.x < -0.01:
+		$Sprite2D.flip_h = true
+	elif velocity.x > 0.01: 
+		$Sprite2D.flip_h = false
+		
 	update_animation()
 
-	
 func _on_navigation_agent_2d_velocity_computed(safe_velocity: Vector2) -> void:
 	nav_agent.velocity = safe_velocity
 
@@ -94,6 +87,8 @@ func update_animation() -> void:
 			animation_playback.travel("attack")
 
 func attack() -> void:
+	if not is_instance_valid(player):
+		return
 	var player_pos: Vector2 = player.global_position
 	var attack_dir: Vector2 = (player_pos - global_position).normalized()
 	$Sprite2D.flip_h = attack_dir.x < 0 and abs(attack_dir.x) >= abs(attack_dir.y)
@@ -101,14 +96,18 @@ func attack() -> void:
 	update_animation()
 	
 	await get_tree().create_timer(attack_speed).timeout
+	
+	if not is_instance_valid(player):
+		state = State.IDLE
+		update_animation()
+		return
+	
 	state = State.IDLE
-	
-	
+
 func take_damage(damage_taken: int) -> void:
 	hitpoints -= damage_taken
 	if hitpoints <= 0:
 		death()
-		
 
 func death() -> void:
 	died.emit(exp_reward)
@@ -116,7 +115,6 @@ func death() -> void:
 	death_scene.position = global_position + Vector2(0.0, -32.0)
 	%Effects.add_child(death_scene)
 	queue_free()
-
 
 func _on_hit_box_area_entered(area: Area2D) -> void:
 	area.owner.take_damage(attack_damage)

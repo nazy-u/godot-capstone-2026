@@ -596,16 +596,34 @@ tile_map_data = PackedByteArray("AAAgAB8AAAAAAAAAAAAoACYAAAAAAAAAAAAaADYAAAAAAAA
 tile_set = SubResource("TileSet_y0tqy")
 
 [node name="Player" parent="." unique_id=983239 instance=ExtResource("13_icpcy")]
-position = Vector2(1244, 1465)
+position = Vector2(1263, 1634)
 
 [node name="Enemies" type="Node2D" parent="." unique_id=1496244169]
 y_sort_enabled = true
 
 [node name="Enemy" parent="Enemies" unique_id=391560189 instance=ExtResource("22_r7dft")]
-position = Vector2(1228, 1332)
+position = Vector2(983, 1195)
 
 [node name="Enemy2" parent="Enemies" unique_id=1783407380 instance=ExtResource("22_r7dft")]
-position = Vector2(1656, 1580)
+position = Vector2(2357, 1474)
+
+[node name="Enemies" type="Node2D" parent="Enemies" unique_id=72233985]
+y_sort_enabled = true
+
+[node name="Enemy" parent="Enemies/Enemies" unique_id=218857097 instance=ExtResource("22_r7dft")]
+position = Vector2(1959, 1676)
+
+[node name="Enemy2" parent="Enemies/Enemies" unique_id=2110991054 instance=ExtResource("22_r7dft")]
+position = Vector2(1078, 798)
+
+[node name="Enemies" type="Node2D" parent="Enemies/Enemies" unique_id=2048967538]
+y_sort_enabled = true
+
+[node name="Enemy" parent="Enemies/Enemies/Enemies" unique_id=525856597 instance=ExtResource("22_r7dft")]
+position = Vector2(2291, 1761)
+
+[node name="Enemy2" parent="Enemies/Enemies/Enemies" unique_id=1127337286 instance=ExtResource("22_r7dft")]
+position = Vector2(908, 714)
 
 [node name="Effects" type="Node2D" parent="." unique_id=563103041]
 unique_name_in_owner = true

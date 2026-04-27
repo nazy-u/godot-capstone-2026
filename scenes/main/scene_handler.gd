@@ -5,17 +5,18 @@ extends Node
 
 func _ready() -> void:
 	load_main_menu("game_start")
-	
+
 func load_main_menu(origin: String) -> void:
 	if origin == "end_game_screen":
 		get_node("GameScene").queue_free()
 	var main_menu: Control = main_menu_packed.instantiate()
-	main_menu.new_game_pressed.connect(new_game)
+	main_menu.name = "MainMenu"                                    # fix: set name explicitly
+	main_menu.new_game_pressed.connect(new_game)                   # fix: removed corrupted link
 	main_menu.settings_pressed.connect(settings_open)
 	main_menu.about_pressed.connect(about_open)
 	main_menu.exit_pressed.connect(exit_game)
 	add_child(main_menu)
-	
+
 func new_game(origin: String) -> void:
 	if origin == "main_menu":
 		get_node("MainMenu").queue_free()
@@ -23,13 +24,12 @@ func new_game(origin: String) -> void:
 		get_node("GameScene").queue_free()
 		await get_tree().process_frame
 	var game_scene: Node2D = game_scene_packed.instantiate()
+	game_scene.name = "GameScene"                                  # fix: set name explicitly
 	add_child(game_scene)
-	
+
 func settings_open(_origin: String) -> void:
 	pass
-
 func about_open(_origin: String) -> void:
 	pass
-
 func exit_game(_origin: String) -> void:
 	get_tree().quit()
