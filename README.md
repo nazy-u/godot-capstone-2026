@@ -10,7 +10,7 @@ Pixel Frog for Tiny Swords Resource Pack
 
 Game Development Center for Tutorial
 
-To run the project,
+To run the project
 -
 1. Download Godot from godotengine.org
 Windows: 
