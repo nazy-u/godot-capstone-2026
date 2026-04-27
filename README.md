@@ -1,15 +1,17 @@
 This project was created for the Olentangy Academy STEM-Fest Senior Capstone 2026.
-Collaborators: Naz, Dat
-
-Ran in Godot Engine V4.6.1
 -
+Collaborators: Naz, Dat
+-
+Ran in Godot Engine V4.6.1
+
 Credits to: 
 -
 Pixel Frog for Tiny Swords Resource Pack
+
 Game Development Center for Tutorial
 
 To run the project,
-
+-
 1. Download Godot from godotengine.org
 Windows: 
 https://godotengine.org/download/windows/
