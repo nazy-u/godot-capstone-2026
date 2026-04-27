@@ -23,6 +23,9 @@ https://godotengine.org/download/macos/
 2. Download all files from this project and unzip 
 3. Open Godot Application
 4. Press Import at the top of the project menu, navigate to the location of your files.
-   (IMPORTANT): Make sure to import the whole folder of files, not just the project.godot. 
+   
+   (IMPORTANT): Make sure to import the whole folder of files, not just the project.godot.
+
    If your having trouble finding your folder from /Users/name, try moving your folder to the desktop and navigating to Users/name/Desktop
-5. Open the project and press Run Project (Alternatively, Windows: F5, Mac: Command + B)
+
+6. Open the project and press Run Project (Alternatively, Windows: F5, Mac: Command + B)
